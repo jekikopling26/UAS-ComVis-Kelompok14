@@ -1,0 +1,5 @@
+Output,Fitur,Model,Benar,Akurasi,Macro F1,Waktu (detik)
+1,SIFT,CNN,26/48,0.542,0.539,16.512
+2,SIFT,MobileNetV2,32/48,0.667,0.665,66.95
+3,LBP,CNN,27/48,0.562,0.567,19.485
+4,LBP,MobileNetV2,29/48,0.604,0.606,102.865

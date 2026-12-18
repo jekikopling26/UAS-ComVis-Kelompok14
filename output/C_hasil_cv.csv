@@ -1,0 +1,5 @@
+Fitur,Model,Output,Akurasi rata-rata,Akurasi std,Macro F1 rata-rata,Macro F1 std
+SIFT,CNN,1,0.595,0.082,0.593,0.084
+SIFT,MobileNetV2,2,0.624,0.037,0.624,0.037
+LBP,CNN,3,0.465,0.071,0.453,0.079
+LBP,MobileNetV2,4,0.632,0.066,0.628,0.076
